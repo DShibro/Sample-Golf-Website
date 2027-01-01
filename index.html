@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Limpkin Run Golf Club</title>
+<meta name="claude:search" content="A sample website for a made-up public golf course, Limpkin Run, in Coral Springs, Florida. Visitors pick a day, group size and tee time in a working demo booking form, read three hole guides and a full scorecard, and see rates, lessons, the restaurant and contact details. Illustrated sunrise scene with palms, a lake and a wading bird, in deep green, aqua and coral. Golf club homepage demo.">
+<meta name="description" content="Sample website for a fictional 18-hole public golf course in Coral Springs, Florida.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Yeseva+One&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="sample">This is a sample website. Limpkin Run is not a real golf course.</p>
+
+<header>
+  <a class="logo" href="#top">Limpkin Run</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#tee-times">Tee times</a>
+    <a href="#course">The course</a>
+    <a href="#rates">Rates</a>
+    <a href="#lessons">Lessons</a>
+    <a href="#porch">The Porch</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="intro">
+    <h1>Public golf where the suburbs meet the sawgrass</h1>
+    <p>Eighteen holes of palms, lakes and wading birds in Coral Springs, Florida. Open to everyone, every day.</p>
+    <p class="acts"><a class="btn" href="#tee-times">Book a tee time</a> <a class="btn line" href="#course">See the course</a></p>
+  </div>
+  <svg class="scene" viewBox="0 0 1600 900" role="img" aria-label="Sunrise over a lakeside green with palms, a flag and a limpkin standing in the shallows">
+    <defs>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd3b4"/><stop offset=".45" stop-color="#8fd3d0"/><stop offset="1" stop-color="#2f9a9c"/></linearGradient>
+      <linearGradient id="turf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7cbf5a"/><stop offset="1" stop-color="#2f8a4d"/></linearGradient>
+      <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17684a"/><stop offset="1" stop-color="#0c4636"/></linearGradient>
+      <path id="frond" d="M0 0C28 -44 84 -52 124 4C112 -8 104 -12 98 -12L100 4L84 -16L82 2L66 -20L62 -2L48 -20L42 -4L30 -14L24 -2Z"/>
+      <g id="crown">
+        <use href="#frond" transform="rotate(34)"/><use href="#frond" transform="rotate(-4)"/><use href="#frond" transform="rotate(-42)"/><use href="#frond" transform="rotate(-76) scale(.9)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(34)"/><use href="#frond" transform="scale(-1 1) rotate(-4)"/><use href="#frond" transform="scale(-1 1) rotate(-42)"/>
+      </g>
+      <g id="palm"><path d="M-9 0C-2 -90 -10 -180 2 -262L14 -262C8 -180 16 -90 15 0Z" fill="#7a5a48"/><path d="M4 0C10 -90 4 -180 9 -262L14 -262C8 -180 16 -90 15 0Z" fill="#a67c5c"/><use href="#crown" x="8" y="-262"/></g>
+    </defs>
+    <circle cx="1235" cy="430" r="118" fill="#fff3d6"/><circle cx="1235" cy="430" r="175" fill="#fff3d6" opacity=".28"/>
+    <g fill="#fff" opacity=".7"><path d="M930 250c40-34 90-26 110 0c40-14 74 4 84 24H890c6-16 20-24 40-24z"/><path d="M1380 190c30-26 70-20 86 0c30-10 58 4 64 18h-180c4-12 14-18 30-18z"/></g>
+    <path d="M0 512C160 484 250 500 420 490S700 506 880 488s300 18 440 0s200 8 280-4V580H0Z" fill="#9ccbb4"/>
+    <path d="M0 532C120 512 300 524 470 516s330 14 540 0s380 14 590-6V600H0Z" fill="#62a98c"/>
+    <g fill="#3f8f74"><use href="#palm" transform="translate(1010 548) scale(.42)"/><use href="#palm" transform="translate(1062 552) scale(.34)"/><use href="#palm" transform="translate(1420 546) scale(.5)"/><use href="#palm" transform="translate(1365 550) scale(.36)"/></g>
+    <path d="M0 548H1600V900H0Z" fill="url(#water)"/>
+    <g fill="#fff3d6" opacity=".75"><path d="M1150 574h170l-20 7h-130zM1120 604h210l-30 8h-150zM1170 638h150l-16 7h-118zM1130 672h170l-30 8h-112z"/></g>
+    <path d="M0 566C220 540 470 556 640 592C800 628 690 676 500 700C300 724 130 708 0 730Z" fill="url(#turf)"/>
+    <path d="M0 730C130 708 300 724 500 700C690 676 786 640 722 614C760 650 700 700 500 722C300 744 130 728 0 752Z" fill="#d9b98a"/>
+    <ellipse cx="470" cy="628" rx="172" ry="34" fill="#a8d977"/>
+    <path d="M200 650c34-20 82-16 104 2c12 14-20 26-58 24s-66-12-46-26z" fill="#f7e3bd"/><path d="M200 650c34-20 82-16 104 2c-30-8-74-10-104-2z" fill="#3f8f4d"/>
+    <ellipse cx="520" cy="634" rx="52" ry="6" fill="#4f9a4b" opacity=".55"/>
+    <path d="M470 632V490" stroke="#fff" stroke-width="5"/><path d="M472 490c26-10 40 10 70 0v40c-30 10-44-10-70 0z" fill="#ff5a45"/>
+    <circle cx="398" cy="630" r="6" fill="#fff"/>
+    <path d="M1600 640C1440 650 1330 690 1240 760C1130 840 900 800 700 828C460 860 200 800 0 822V900H1600Z" fill="url(#near)"/>
+    <g fill="#0c4636"><use href="#palm" transform="translate(1490 720) scale(1.45)"/><use href="#palm" transform="translate(1360 740) scale(1.02)"/></g>
+    <g id="bird" transform="translate(985 560)">
+      <path d="M-40 246h150" stroke="#fff" stroke-width="4" opacity=".55"/>
+      <path d="M28 128L20 190L34 250M58 126L64 188L56 252" fill="none" stroke="#3c4a3a" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-34 -62C-60 -52 -98 -44 -122 -18C-98 -34 -62 -40 -30 -42Z" fill="#e39a4a"/>
+      <path d="M-36 -60C-30 -84 8 -84 14 -58C20 -30 -10 -10 2 22C40 20 96 48 146 116C110 112 90 138 46 138C0 138 -30 108 -28 62C-27 30 -8 4 -10 -24C-14 -38 -36 -40 -36 -60Z" fill="#6b4630"/>
+      <path d="M20 40C62 42 104 70 146 116C110 112 88 130 56 122C26 112 14 74 20 40Z" fill="#4c2f20"/>
+      <g fill="#fbeedd"><path d="M-6 44l8 14l-12-4zM-10 74l10 12l-13-2zM4 102l10 9l-13 1zM40 62l12 11l-15-2zM66 78l12 11l-15-2zM48 92l12 9l-15 0zM84 98l12 8l-15 1zM-2 8l6 11l-10-4zM2 -24l4 11l-9-5z"/></g>
+      <circle cx="-14" cy="-60" r="6" fill="#fff3d6"/><circle cx="-15" cy="-60" r="3.4" fill="#1b1410"/>
+    </g>
+    <g stroke="#0c4636" stroke-width="7" stroke-linecap="round" fill="none"><path d="M1130 850q-4-90 20-150M1150 850q6-80 46-130M1116 850q-10-60-40-96M700 860q-4-70 14-116M716 860q8-50 38-80M684 860q-10-50-34-74M90 860q-4-80 14-130M108 860q8-60 42-96M76 860q-10-50-34-74"/></g>
+  </svg>
+</section>
+
+<section class="band deep" id="tee-times">
+  <h2>Book a tee time</h2>
+  <p class="lead">Choose a day and a time. Every rate includes a shared cart.</p>
+  <form id="book" class="book">
+    <div class="pick">
+      <div class="row">
+        <label for="day">Day <input type="date" id="day" required></label>
+        <fieldset><legend>Golfers</legend><div class="seg" id="golfers">
+          <label><input type="radio" name="n" id="n1" value="1"><span>1</span></label><label><input type="radio" name="n" id="n2" value="2" checked><span>2</span></label><label><input type="radio" name="n" id="n3" value="3"><span>3</span></label><label><input type="radio" name="n" id="n4" value="4"><span>4</span></label></div></fieldset>
+        <fieldset><legend>Holes</legend><div class="seg">
+          <label><input type="radio" name="h" id="h18" value="18" checked><span>18</span></label><label><input type="radio" name="h" id="h9" value="9"><span>9</span></label></div></fieldset>
+      </div>
+      <div id="slots"></div>
+    </div>
+    <div class="ticket">
+      <h3>Your round</h3>
+      <p id="when" aria-live="polite">Pick a time to see your total.</p>
+      <p id="total"></p>
+      <label for="name">Name <input id="name" autocomplete="name" required></label>
+      <label for="email">Email <input id="email" type="email" autocomplete="email" required></label>
+      <button class="btn" id="go">Request this time</button>
+      <p class="small">Demo booking with sample times. Nothing is sent or charged.</p>
+      <p id="done" role="status"></p>
+    </div>
+  </form>
+</section>
+
+<section class="band" id="course">
+  <div class="split">
+    <h2>A friendly start, a brave finish</h2>
+    <p class="lead">The opening holes give you room to miss. The back nine brings the lakes in close, and the par 5 finish asks one last question about the water.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Holes</dt><dd>18</dd></div><div><dt>Par</dt><dd>72</dd></div><div><dt>Yards from the back</dt><dd>6,913</dd></div><div><dt>Yards from the front</dt><dd id="fwd">5,277</dd></div>
+  </dl>
+  <h3 class="sub">Three holes you will talk about afterward</h3>
+  <div class="holes">
+    <article>
+      <svg viewBox="0 0 300 340" role="img" aria-label="Hole 3 from above: a carry over a pond to a small green"><path d="M0 0H300V340H0Z" fill="#1c7350"/><path d="M0 128C70 96 150 120 214 108S290 130 300 124V250C240 270 170 244 110 258S30 262 0 246Z" fill="#8fd3d0"/><path d="M96 66C110 26 190 20 214 58C232 92 196 112 154 110S84 100 96 66Z" fill="#a8d977"/><path d="M62 74c10-16 26-10 26 6s-6 26-18 24s-16-16-8-30zM222 84c14-8 30 2 26 16s-26 14-32 4s-4-14 6-20z" fill="#f7e3bd"/><path d="M118 282h64v34h-64z" fill="#7cbf5a"/><path d="M150 298Q176 180 160 72" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 7"/><path d="M160 72V44" stroke="#fff" stroke-width="3"/><path d="M161 44l20 7l-20 7z" fill="#ff5a45"/><g fill="#0c4636"><circle cx="40" cy="36" r="20"/><circle cx="262" cy="36" r="24"/><circle cx="52" cy="300" r="26"/><circle cx="250" cy="302" r="22"/></g></svg>
+      <h4>Hole 3: The Apple Snail</h4><p class="num">Par 3, 164 yards</p>
+      <p>All carry over the pond where the limpkins hunt snails. Take one more club than you think.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 300 340" role="img" aria-label="Hole 9 from above: a fairway bending right past bunkers"><path d="M0 0H300V340H0Z" fill="#1c7350"/><path d="M92 322C60 240 70 160 130 120C160 98 176 84 196 92C226 104 200 150 172 176C138 210 146 260 150 322Z" fill="#7cbf5a"/><ellipse cx="226" cy="62" rx="44" ry="32" fill="#a8d977"/><path d="M176 196c14-12 32-6 32 8s-18 24-32 18s-12-16 0-26zM196 160c12-8 26-2 24 10s-18 16-26 10s-8-14 2-20zM164 56c10-10 20-4 20 8s-8 16-18 14s-10-14-2-22z" fill="#f7e3bd"/><path d="M122 312Q92 196 150 132L226 62" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 7"/><path d="M226 62V34" stroke="#fff" stroke-width="3"/><path d="M227 34l20 7l-20 7z" fill="#ff5a45"/><g fill="#0c4636"><circle cx="34" cy="60" r="26"/><circle cx="74" cy="92" r="20"/><circle cx="28" cy="130" r="22"/><circle cx="244" cy="250" r="28"/><circle cx="212" cy="290" r="20"/><circle cx="272" cy="200" r="18"/></g></svg>
+      <h4>Hole 9: Long Shadow</h4><p class="num">Par 4, 446 yards</p>
+      <p>The hardest hole on the card. Cut the corner over the sand, or play left and settle for a long second.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 300 340" role="img" aria-label="Hole 18 from above: a par 5 curving around a lake"><path d="M0 0H300V340H0Z" fill="#1c7350"/><path d="M110 110C160 76 300 90 300 130V290C250 310 180 300 150 250S80 140 110 110Z" fill="#8fd3d0"/><path d="M130 326C60 290 26 200 52 120C70 66 120 44 176 46C204 48 200 78 170 80C120 82 96 104 92 146C88 206 130 260 184 306C190 330 150 336 130 326Z" fill="#7cbf5a"/><ellipse cx="236" cy="62" rx="40" ry="28" fill="#a8d977"/><path d="M232 98c14-6 28-2 28 6s-16 10-26 8s-12-10-2-14zM30 168c8-10 18-4 18 8s-6 18-14 16s-10-16-4-24z" fill="#f7e3bd"/><path d="M150 312Q40 220 76 120Q120 52 236 62" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 7"/><path d="M236 62V34" stroke="#fff" stroke-width="3"/><path d="M237 34l20 7l-20 7z" fill="#ff5a45"/><g fill="#0c4636"><circle cx="30" cy="40" r="24"/><circle cx="24" cy="280" r="26"/><circle cx="58" cy="312" r="18"/><circle cx="120" cy="20" r="18"/></g></svg>
+      <h4>Hole 18: Last Light</h4><p class="num">Par 5, 556 yards</p>
+      <p>The lake sits on your right from tee to green. Three sensible shots get you home, with the Porch watching.</p>
+    </article>
+  </div>
+  <h3 class="sub">Scorecard</h3>
+  <div class="cards" id="cards"></div>
+  <p class="small">Handicap ranks the holes from hardest (1) to easiest (18).</p>
+</section>
+
+<section class="band aqua" id="rates">
+  <h2>Rates</h2>
+  <p class="lead">Per golfer, with a shared cart and range balls before your round. Twilight starts at 2 PM.</p>
+  <table class="rates"><thead><tr><th>Round</th><th>Monday to Thursday</th><th>Friday to Sunday</th></tr></thead><tbody id="rate"></tbody></table>
+  <ul class="notes"><li><b>Juniors</b> 17 and under play for half price after 2 PM with a paying adult.</li><li><b>Rental clubs</b> are $35 a set, left or right handed.</li><li><b>Plans change.</b> Cancel free up to 24 hours ahead. If lightning closes the course, you get a rain check for the holes you missed.</li></ul>
+</section>
+
+<section class="band" id="lessons">
+  <div class="split"><h2>Lessons and practice</h2><p class="lead">New to golf, or rebuilding a swing? Start on the range, where nobody is keeping score.</p></div>
+  <div class="three">
+    <div><h3>First Swing</h3><p class="num">$35, group of six</p><p>An hour for complete beginners, Saturdays at 9 AM. Clubs are provided.</p></div>
+    <div><h3>Private lesson</h3><p class="num">$85, 45 minutes</p><p>One on one, with video of your swing to take home. Bring a friend for $30 more.</p></div>
+    <div><h3>Practice range</h3><p class="num">$9 small, $14 large</p><p>Twenty grass bays, a chipping green and a putting green. Lit until 9 PM.</p></div>
+  </div>
+</section>
+
+<section class="porch" id="porch">
+  <svg viewBox="0 0 800 620" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The clubhouse porch at dusk with string lights over the lake">
+    <defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d3f5c"/><stop offset=".55" stop-color="#e8806c"/><stop offset=".75" stop-color="#ffc79a"/></linearGradient></defs>
+    <path d="M0 0H800V620H0Z" fill="url(#dusk)"/>
+    <g fill="#153f45"><use href="#palm" transform="translate(90 470) scale(1.15)"/><use href="#palm" transform="translate(735 470) scale(.95)"/></g>
+    <path d="M130 300L230 200H590L690 300Z" fill="#0c3a35"/><path d="M130 300H690V314H130Z" fill="#ff5a45"/>
+    <path d="M165 314H655V470H165Z" fill="#ffdf9e"/><path d="M165 314H655V340H165Z" fill="#e9a861"/>
+    <g fill="#0c3a35"><path d="M165 314h12v156h-12zM283 314h12v156h-12zM404 314h12v156h-12zM525 314h12v156h-12zM643 314h12v156h-12zM165 430h490v7h-490z"/>
+    <path d="M205 438v-34h50v34h-6v-26h-38v26zM325 438v-34h50v34h-6v-26h-38v26zM446 438v-34h50v34h-6v-26h-38v26z"/><circle cx="217" cy="384" r="10"/><path d="M204 410c0-20 26-20 26 0z"/><circle cx="472" cy="384" r="10"/><path d="M459 410c0-20 26-20 26 0z"/></g>
+    <path d="M165 322Q224 356 289 322T410 322T531 322T655 322" fill="none" stroke="#0c3a35" stroke-width="2"/>
+    <g fill="#fff8df"><circle cx="195" cy="335" r="6"/><circle cx="226" cy="340" r="6"/><circle cx="258" cy="335" r="6"/><circle cx="440" cy="310" r="0"/></g>
+    <path d="M0 470H800V620H0Z" fill="#17574f"/><path d="M120 470H700L740 496H80Z" fill="#8a5d45"/>
+    <path d="M0 530C200 506 560 520 800 540V620H0Z" fill="#e8806c"/><g fill="#ffdf9e"><path d="M230 544h300l-20 7h-250zM200 568h350l-30 7h-270zM260 592h260l-20 7h-210z"/></g>
+  </svg>
+  <div>
+    <h2>The Porch</h2>
+    <p class="lead">Breakfast before the first group, cold drinks after the last one. You don't need a tee time to eat here.</p>
+    <ul class="menu"><li><span>Dawn Patrol egg and cheese on Cuban bread</span><b>$8</b></li><li><span>Grilled mahi sandwich, key lime slaw</span><b>$17</b></li><li><span>The Turn: hot dog, chips and a drink</span><b>$10</b></li><li><span>Half iced tea, half lemonade</span><b>$4</b></li></ul>
+    <p>Open daily, 6:30 AM to 8 PM. Seats 90 for outings and parties.</p>
+    <a class="btn" href="#visit">Plan an event</a>
+  </div>
+</section>
+
+<section class="band" id="visit">
+  <div class="split visit">
+    <div>
+      <h2>Come and see us</h2>
+      <p class="lead">We're in Coral Springs, in northwest Broward County, with the Everglades just to the west.</p>
+      <dl class="info">
+        <dt>Golf shop</dt><dd>Daily, 6:30 AM to 6 PM</dd>
+        <dt>Phone</dt><dd><a href="tel:+19545550142">(954) 555-0142</a></dd>
+        <dt>Email</dt><dd><a href="mailto:hello@limpkinrun.example">hello@limpkinrun.example</a></dd>
+        <dt>What to wear</dt><dd>Collared shirts or golf tops. Soft spikes or sneakers. No metal spikes.</dd>
+        <dt>Wildlife</dt><dd>Birds and alligators live here. Give both plenty of room, and leave balls in the water.</dd>
+      </dl>
+      <p class="small">Sample contact details. They don't reach anyone.</p>
+    </div>
+    <form id="ask">
+      <h3>Send us a message</h3>
+      <label for="topic">What's it about? <select id="topic"><option>A question</option><option>A golf outing</option><option>An event at the Porch</option><option>Lessons</option></select></label>
+      <label for="who">Name <input id="who" autocomplete="name" required></label>
+      <label for="reply">Email <input id="reply" type="email" autocomplete="email" required></label>
+      <label for="msg">Message <textarea id="msg" rows="4" required></textarea></label>
+      <button class="btn">Send message</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="logo">Limpkin Run</p>
+  <p>A sample website for a fictional golf course. The name, course, prices, menu and contact details are made up.</p>
+  <p><a href="#tee-times">Book a tee time</a> <a href="#rates">Rates</a> <a href="#visit">Visit</a> <a href="#top">Back to top</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
